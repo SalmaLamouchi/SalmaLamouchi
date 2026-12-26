@@ -21,7 +21,7 @@
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="">
+<img src="divider.svg" width="100%" alt="">
 
 <h2 align="center">À propos</h2>
 
